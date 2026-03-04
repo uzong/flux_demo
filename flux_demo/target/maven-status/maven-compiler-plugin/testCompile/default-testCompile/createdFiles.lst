@@ -1,0 +1,5 @@
+com/example/fluxdemo/FluxDemoApplicationTests.class
+com/example/fluxdemo/controller/FluxDemoControllerTest.class
+com/example/fluxdemo/controller/ServerSentEventsControllerTest.class
+com/example/fluxdemo/controller/StreamControllerTest.class
+com/example/fluxdemo/service/StreamServiceTest.class

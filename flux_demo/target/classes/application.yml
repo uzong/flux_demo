@@ -1,0 +1,5 @@
+server.port=8080
+spring.application.name=flux-demo
+
+logging.level.org.springframework.web=INFO
+logging.level.com.example.fluxdemo=DEBUG
